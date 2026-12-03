@@ -6,6 +6,6 @@ Full-stack engineer and AI developer in Accra, Ghana. I build production web pro
 
 **Stack:** TypeScript · Next.js · React · Node.js · PostgreSQL · Supabase · Tailwind CSS
 
-**Selected work:** [Rook](https://github.com/daniel-amekpoagbe/Rook) · [Builderr](https://github.com/daniel-amekpoagbe/Builderr) · [react-seo-skills](https://github.com/daniel-amekpoagbe/react-seo-skills)
+**Selected work:** [Rook](https://github.com/daniel-amekpoagbe/Rook) · [react-seo-skills](https://github.com/daniel-amekpoagbe/react-seo-skills)
 
 [Portfolio](https://www.amekpoagbe.com/) · [LinkedIn](https://www.linkedin.com/in/amekpoagbe-daniel/) · [X](https://x.com/jombotey)
