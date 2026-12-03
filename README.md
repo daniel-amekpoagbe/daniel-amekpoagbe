@@ -1,10 +1,11 @@
-**DANIEL AMEKPOAGBE YAWSON**  
-Full-stack Engineer, Accra, Ghana
+# Daniel Amekpoagbe
 
-I build software products and intelligent systems that help businesses automate operations, improve customer experiences, and work more efficiently.
+Full-stack engineer and AI developer in Accra, Ghana. I build production web products and AI support systems that help businesses operate better.
 
-Currently building [Dalruz](https://www.dalruz.com/), an AI-powered customer support platform designed to help businesses manage conversations across channels, generate context-aware replies, and automate support workflows while keeping human teams in control.
+**Currently building [Dalruz](https://www.dalruz.com/)** — a shared AI inbox for agencies, covering email, Instagram, WhatsApp, and TikTok.
 
-- [Portfolio](https://www.amekpoagbe.com/)
-- [LinkedIn](https://www.linkedin.com/in/amekpoagbe-daniel/)
-- [X / Twitter](https://twitter.com/jombotey)
+**Stack:** TypeScript · Next.js · React · Node.js · PostgreSQL · Supabase · Tailwind CSS
+
+**Selected work:** [Rook](https://github.com/daniel-amekpoagbe/Rook) · [Builderr](https://github.com/daniel-amekpoagbe/Builderr) · [react-seo-skills](https://github.com/daniel-amekpoagbe/react-seo-skills)
+
+[Portfolio](https://www.amekpoagbe.com/) · [LinkedIn](https://www.linkedin.com/in/amekpoagbe-daniel/) · [X](https://x.com/jombotey)
